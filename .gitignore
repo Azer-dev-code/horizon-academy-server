@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+data/.jwt-secret
+data/tts-cache/
+data/backups/
+data/academy.db
+uploads/
+*.log
+.DS_Store
